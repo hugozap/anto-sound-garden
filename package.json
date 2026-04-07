@@ -1,0 +1,16 @@
+{
+  "name": "anto-sound-garden",
+  "version": "1.0.0",
+  "description": "An interactive sound garden where you plant flowers and trees that produce looping sounds. Each plant type has its own unique synthesized sound created with the Web Audio API.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "serve": "^14.2.6"
+  }
+}

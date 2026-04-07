@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anto Sound Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Anto Sound Garden</h1>
+  <p class="subtitle">Planta tu jardin musical</p>
+
+  <div class="toolbar" id="toolbar">
+    <button class="plant-btn selected" data-plant="0" title="Flor de cerezo">
+      <span class="plant-emoji">&#x1F338;</span>
+      <span class="plant-name">Campana</span>
+    </button>
+    <button class="plant-btn" data-plant="1" title="Hibisco">
+      <span class="plant-emoji">&#x1F33A;</span>
+      <span class="plant-name">Pad</span>
+    </button>
+    <button class="plant-btn" data-plant="2" title="Girasol">
+      <span class="plant-emoji">&#x1F33B;</span>
+      <span class="plant-name">Pluck</span>
+    </button>
+    <button class="plant-btn" data-plant="3" title="Tulipan">
+      <span class="plant-emoji">&#x1F337;</span>
+      <span class="plant-name">Chime</span>
+    </button>
+    <button class="plant-btn" data-plant="4" title="Hongo">
+      <span class="plant-emoji">&#x1F344;</span>
+      <span class="plant-name">Bajo</span>
+    </button>
+  </div>
+
+  <div class="controls">
+    <button id="play-btn" class="btn btn-play">&#9654; Play</button>
+    <button id="clear-btn" class="btn btn-clear">Limpiar</button>
+    <div class="save-load-group">
+      <button id="save-btn" class="btn btn-clear" title="Guardar">&#x1F4BE;</button>
+      <div class="load-wrapper">
+        <button id="load-btn" class="btn btn-clear" title="Cargar">&#x1F4C2;</button>
+        <div id="load-dropdown" class="load-dropdown hidden">
+          <ul id="saves-list"></ul>
+          <p id="no-saves" class="no-saves">No hay jardines guardados</p>
+        </div>
+      </div>
+    </div>
+    <span id="plant-count" class="plant-count">0 plantas</span>
+  </div>
+
+  <div class="garden-wrapper">
+    <canvas id="garden-canvas"></canvas>
+  </div>
+
+  <p class="footer">Hecho con amor para Anto</p>
+
+  <!-- Decorative stars -->
+  <div class="deco-star" style="top:10%;left:5%;animation-delay:0s">&#10022;</div>
+  <div class="deco-star" style="top:20%;right:8%;animation-delay:1s;font-size:1.5rem">&#10023;</div>
+  <div class="deco-star" style="bottom:15%;left:10%;animation-delay:2s">&#10022;</div>
+  <div class="deco-star" style="top:50%;right:3%;animation-delay:0.5s;font-size:1rem">&#10023;</div>
+  <div class="deco-star" style="bottom:30%;right:15%;animation-delay:1.5s;font-size:2.5rem">&#10022;</div>
+  <div class="deco-star" style="top:5%;left:50%;animation-delay:2.5s;font-size:1.2rem">&#10023;</div>
+
+  <!-- Floating hearts -->
+  <div class="deco-heart" style="top:15%;left:2%;animation-delay:0s;font-size:1.8rem">&#9829;</div>
+  <div class="deco-heart" style="top:60%;right:4%;animation-delay:3s;font-size:1.2rem">&#9829;</div>
+  <div class="deco-heart" style="bottom:10%;left:15%;animation-delay:6s;font-size:1.5rem">&#9829;</div>
+  <div class="deco-heart" style="top:35%;right:12%;animation-delay:9s;font-size:1rem">&#9829;</div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
